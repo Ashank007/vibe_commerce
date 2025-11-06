@@ -9,7 +9,6 @@ const db = new sqlite3.Database('./cart.db', (err) => {
   console.log('Connected to the SQLite database.');
 });
 
-// Create tables
 db.serialize(() => {
   db.run(`CREATE TABLE IF NOT EXISTS products (
     id INTEGER PRIMARY KEY,
@@ -24,7 +23,6 @@ db.serialize(() => {
     FOREIGN KEY (productId) REFERENCES products(id)
   )`);
 
-  // Insert mock products if not exist
   db.get("SELECT COUNT(*) as count FROM products", (err, row) => {
     if (row.count === 0) {
       const products = [

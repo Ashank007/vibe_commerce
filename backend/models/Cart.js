@@ -2,12 +2,10 @@ import db from '../config/database.js';
 
 export function addToCart(productId, qty) {
   return new Promise((resolve, reject) => {
-    // Check if product already exists in cart
     db.get("SELECT id, quantity FROM cart WHERE productId = ?", [productId], (err, row) => {
       if (err) {
         reject(err);
       } else if (row) {
-        // Update existing quantity
         const newQty = row.quantity + qty;
         db.run("UPDATE cart SET quantity = ? WHERE id = ?", [newQty, row.id], function(err) {
           if (err) {
@@ -17,7 +15,6 @@ export function addToCart(productId, qty) {
           }
         });
       } else {
-        // Insert new item
         db.run("INSERT INTO cart (productId, quantity) VALUES (?, ?)", [productId, qty], function(err) {
           if (err) {
             reject(err);
@@ -67,10 +64,9 @@ export function checkoutCart() {
       const receipt = {
         total,
         timestamp: new Date().toISOString(),
-        items: cart.items
-      };
-      // Clear cart
-      db.run("DELETE FROM cart", [], (err) => {
+         items: cart.items
+       };
+       db.run("DELETE FROM cart", [], (err) => {
         if (err) {
           reject(err);
         } else {

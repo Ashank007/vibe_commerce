@@ -5,7 +5,6 @@ import Cart from './components/Cart';
 import Checkout from './components/Checkout';
 import Loading from './components/Loading';
 
-// Mock product data
 const mockProducts = [
   { id: 1, name: 'Wireless Bluetooth Headphones', price: 79.99 },
   { id: 2, name: 'Smart Fitness Watch', price: 199.99 },
@@ -27,7 +26,6 @@ function App() {
 
   const fetchProducts = async () => {
     setLoading(true);
-    // Use mock data directly for consistent 5 products
     setProducts(mockProducts);
     setLoading(false);
   };

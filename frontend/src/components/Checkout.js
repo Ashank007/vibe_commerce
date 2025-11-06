@@ -11,7 +11,7 @@ function Checkout({ cart, onClose, fetchCart }) {
     try {
       const res = await axios.post('http://localhost:5000/api/cart/checkout', { cartItems: cart.items, name, email });
       setReceipt(res.data);
-      fetchCart(); // Refresh cart after checkout
+      fetchCart();
     } catch (error) {
       console.error('Error during checkout:', error);
     }

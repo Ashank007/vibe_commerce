@@ -8,8 +8,7 @@ export async function getAllProducts() {
       name: product.title,
       price: product.price
     }));
-  } catch (error) {
-    // Fallback to local DB
+   } catch (error) {
     return new Promise((resolve, reject) => {
       import('../config/database.js').then(({ default: db }) => {
         db.all("SELECT * FROM products", [], (err, rows) => {

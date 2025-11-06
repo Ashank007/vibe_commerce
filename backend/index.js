@@ -8,11 +8,9 @@ import './config/database.js';
 const app = express();
 const PORT = 5000;
 
-// Middleware
 app.use(cors());
 app.use(bodyParser.json());
 
-// Routes
 app.use('/api/products', productRoutes);
 app.use('/api/cart', cartRoutes);
 
