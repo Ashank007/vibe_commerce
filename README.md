@@ -2,7 +2,7 @@
 
 A modern, full-stack e-commerce application built with React and Node.js, featuring a sleek UI and robust backend for seamless shopping experiences.
 
-## 🚀 Features
+## Features
 
 - **Product Catalog**: Browse a curated selection of products
 - **Shopping Cart**: Add, remove, and manage items in your cart with persistent storage
@@ -11,7 +11,7 @@ A modern, full-stack e-commerce application built with React and Node.js, featur
 - **Real-time Updates**: Instant cart updates without page refreshes
 - **Persistent Storage**: Local SQLite database for cart and product data
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Frontend
 - **React** - UI library for building interactive interfaces
@@ -28,7 +28,7 @@ A modern, full-stack e-commerce application built with React and Node.js, featur
 ### Database
 - **SQLite** - File-based database for development and small-scale production
 
-## 📋 Prerequisites
+## Prerequisites
 
 Before running this application, make sure you have the following installed:
 
@@ -36,11 +36,11 @@ Before running this application, make sure you have the following installed:
 - **npm** or **yarn** package manager
 - **Git** for version control
 
-## 🔧 Installation
+## Installation
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Ashank007/vibe_commerce.git
+   git clone https://github.com/ashankgupta/vibe_commerce.git
    cd vibe-commerce
    ```
 
@@ -60,7 +60,7 @@ Before running this application, make sure you have the following installed:
 
    The database will be automatically created when you start the backend server. The SQLite file `cart.db` will be created in the backend directory.
 
-## 🚀 Usage
+## Usage
 
 ### Development
 
@@ -92,7 +92,7 @@ Before running this application, make sure you have the following installed:
    npm start
    ```
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### Products
 - `GET /api/products` - Retrieve all products
@@ -103,7 +103,7 @@ Before running this application, make sure you have the following installed:
 - `DELETE /api/cart/:id` - Remove item from cart
 - `POST /api/cart/checkout` - Process checkout (body: `{ cartItems, name, email }`)
 
-## 🗄 Database Schema
+## Database Schema
 
 ### Products Table
 ```sql
@@ -124,7 +124,7 @@ CREATE TABLE cart (
 );
 ```
 
-## 🌐 Deployment
+## Deployment
 
 ### Backend Deployment
 1. Choose a cloud platform (Heroku, Railway, Render, etc.)
@@ -137,11 +137,7 @@ CREATE TABLE cart (
 2. Deploy to a static hosting service (Netlify, Vercel, GitHub Pages)
 3. Configure the API base URL for production
 
-
-
-
-
-## 📸 Screenshots
+## Screenshots
 
 ### Homepage
 ![Homepage](screenshots/homepage.png)
@@ -149,7 +145,7 @@ CREATE TABLE cart (
 ### Checkout Process
 ![Checkout](screenshots/checkout.png)
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch: `git checkout -b feature/your-feature-name`
@@ -163,13 +159,12 @@ CREATE TABLE cart (
 - Add tests for new features
 - Update documentation as needed
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License 
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Icons and UI inspiration from various design resources
 - Built with modern web technologies for optimal performance
 
-**Happy Shopping! 🛍️**
